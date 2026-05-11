@@ -1,0 +1,22 @@
+{
+    "name": "http-client",
+    "description": "Modern HTTP client",
+    "type": "library",
+    "license": "BSD",
+    "require": {
+        "php": "^8.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "HttpClient\\": "v2/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HttpClient\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    }
+}
