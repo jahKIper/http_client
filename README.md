@@ -246,6 +246,3 @@ $config = new HttpClientConfig(
 
 ---
 
-## License
-
-Проект является частью `AiAgent` и наследует лицензию родительского проекта.
